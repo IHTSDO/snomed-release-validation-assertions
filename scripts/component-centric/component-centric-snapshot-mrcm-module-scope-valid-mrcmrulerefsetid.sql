@@ -15,7 +15,8 @@
 		a.id,
         'curr_mrcmmodulescoperefset_s'
 	from curr_mrcmmodulescoperefset_s a
-	where a.mrcmrulerefsetid NOT IN (select b.refsetid from curr_mrcmdomainrefset_s b
-									union all select c.refsetid from curr_mrcmattributedomainrefset_s c
-									union all select d.refsetid from curr_mrcmattributerangerefset_s d);
+	where a.active = 1
+	and a.mrcmrulerefsetid NOT IN (select b.refsetid from curr_mrcmdomainrefset_s b where b.active = 1
+									union all select c.refsetid from curr_mrcmattributedomainrefset_s c where c.active = 1
+									union all select d.refsetid from curr_mrcmattributerangerefset_s d where d.active = 1);
 	commit;
