@@ -337,6 +337,8 @@
 
 		<script uuid="c779d282-3c4d-4c16-a8a6-8d1a621b247d" category="file-centric-validation" sqlFile="file-centric-snapshot-simple-refset-valid-key.sql" text="There is a 1:1 relationship between the id and the key values in the SIMPLE REFSET snapshot." />
 
+		<script uuid="94903693-2e8c-4fc3-aa78-693fa61ef1eb" category="file-centric-validation" sqlFile="file-centric-snapshot-simple-refset-readded-new-member-id.sql" text="A component was added back to a simple refset under a new member id; the inactive member could have been reactivated instead." severity="WARNING" />
+
 		<script uuid="6a407415-8415-4870-a6ef-b5bc22f73c1f" category="file-centric-validation" sqlFile="file-centric-snapshot-simple-refset-valid-referencedcomponentid.sql" text="All referencedComponentIds in the Simple Refset Snapshot File must refer to valid concepts." />
 
 		<script uuid="eff30fb0-7856-11e1-b0c4-0800200c9a60" category="file-centric-validation" sqlFile="file-centric-snapshot-attribute-value-unique-pair.sql" text="Reference componentId and valueId pair is unique in the ATTRIBUTE VALUE snapshot." />
